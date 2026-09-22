@@ -6,77 +6,39 @@ IT support professional with ActioNet, supporting the Naval War College. CompTIA
 
 Currently studying for AWS Certified Solutions Architect – Associate, with a focus on cloud infrastructure, systems engineering, and security.
 
----
-
 ## Current Focus
 
-- Cloud security and AWS infrastructure
-- Home lab and network architecture
-- Systems programming and development environments
-- Building real-world infrastructure projects
+- Studying AWS architecture 
+- Building infrastructure skills through a VMware home lab
+- Practicing networking, access control, troubleshooting, and recovery
+- Documenting technical work through GitHub
 
----
+## Projects
 
-## Featured Projects
+### Secure Home Remote Access
 
-### Secure Home Remote Access Architecture
-Secure remote access system for a home development workstation using:
+A home-lab project documenting remote access to my Windows development workstation through a Windows management gateway.
 
-- Tailscale private networking
-- SSH key authentication
-- Wake-on-LAN automation
-- Gateway-based device control
+Uses Tailscale for private connectivity, OpenSSH for secure command-line access, RustDesk for remote desktop access, and Wake-on-LAN to start the workstation remotely.
 
-This project documents the architecture and configuration required to securely access a workstation from anywhere without exposing services to the public internet.
+[View project](https://github.com/JoshfBenros/secure-home-remote-access)
 
-Repository:  
-https://github.com/JoshfBenros/secure-home-remote-access
+### AWS SAA Home Lab — In Progress
 
----
+An infrastructure learning project supporting my AWS Solutions Architect – Associate studies.
 
-### Security Investigation Lab
-A virtual lab environment for learning and practicing security analysis using multiple systems and tools.
+I will use my existing VMware home lab to explore access control, compute, storage, networking, and recovery concepts. Completed exercises will document implementation, troubleshooting, and how the concepts map to AWS, including where local environments differ from AWS managed services.
 
-Repository:  
-https://github.com/JoshfBenros/security-investigation-lab
-
----
-
-### AWS Security Projects
-
-Hands-on AWS security labs exploring:
-
-- IAM least privilege
-- Secure S3 configurations
-- EC2 monitoring and logging
-- VPC security architecture
-
----
+[View project](https://github.com/JoshfBenros/aws-saa-home-lab)
 
 ## Lab Environment
 
-My personal lab environment includes:
-
-- Windows development workstation
-- Mac laptop for mobility
-- Linux environments through WSL
-- Virtual machines for security experimentation
-
-The lab is used to experiment with infrastructure, networking, and security tooling.
-
----
-
-## Currently Learning
-
-- AWS cloud architecture
-- Infrastructure design
-- Security monitoring and logging
-- Software development practices
-
----
+- Windows 11 workstation running VMware Workstation
+- Windows management gateway for remote access
+- Linux virtual machines for infrastructure and security exercises
+- Git and GitHub for version control and documentation
 
 ## Connect
 
 - Personal Email: [joshfbenros@hotmail.com](mailto:joshfbenros@hotmail.com)
-- University Email: [josh.benros@uri.edu](mailto:josh.benros@uri.edu)
 - GitHub: [JoshfBenros](https://github.com/JoshfBenros)
