@@ -75,5 +75,6 @@ The lab is used to experiment with infrastructure, networking, and security tool
 
 ## Connect
 
-University Email: josh.benros@uri.edu  
+University Email: josh.benros@uri.edu 
+Personal Email: joshfbenros@hotmail.com
 GitHub: https://github.com/JoshfBenros
