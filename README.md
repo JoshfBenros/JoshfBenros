@@ -1,8 +1,10 @@
 # Joshua Benros
 
-Computer Science student at the University of Rhode Island with a background from Norwich University.
+BA in Computer Science from the University of Rhode Island, with a minor in Cybersecurity, and a BA in Criminal Justice from Norwich University.
 
-Interested in Cloud Infrastructure, Security, and Software Engineering.
+IT support professional with ActioNet, supporting the Naval War College. CompTIA A+ and Security+ certified, with experience in Windows administration, VMware/VDI, Active Directory, Microsoft 365, and identity management.
+
+Currently studying for AWS Certified Solutions Architect – Associate, with a focus on cloud infrastructure, systems engineering, and security.
 
 ---
 
@@ -75,6 +77,6 @@ The lab is used to experiment with infrastructure, networking, and security tool
 
 ## Connect
 
-University Email: josh.benros@uri.edu 
-Personal Email: joshfbenros@hotmail.com
-GitHub: https://github.com/JoshfBenros
+- Personal Email: [joshfbenros@hotmail.com](mailto:joshfbenros@hotmail.com)
+- University Email: [josh.benros@uri.edu](mailto:josh.benros@uri.edu)
+- GitHub: [JoshfBenros](https://github.com/JoshfBenros)
