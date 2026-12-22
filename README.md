@@ -1,44 +1,27 @@
 # Joshua Benros
 
-BA in Computer Science from the University of Rhode Island, with a minor in Cybersecurity, and a BA in Criminal Justice from Norwich University.
+I work in IT support at Brown University Health, where I help hospital staff resolve workstation and connectivity issues. Outside of work, I build and test cloud infrastructure and remote access systems in my own labs.
 
-IT support professional with ActioNet, supporting the Naval War College. CompTIA A+ and Security+ certified, with experience in Windows administration, VMware/VDI, Active Directory, Microsoft 365, and identity management.
+I hold CompTIA A+ and Security+ certifications and I’m studying for the AWS Certified Solutions Architect – Associate exam.
 
-Currently studying for AWS Certified Solutions Architect – Associate, with a focus on cloud infrastructure, systems engineering, and security.
+## Featured projects
 
-## Current Focus
+### [AWS Time Service](https://github.com/JoshfBenros/aws-time-service)
 
-- Studying AWS architecture 
-- Building infrastructure skills through a VMware home lab
-- Practicing networking, access control, troubleshooting, and recovery
-- Documenting technical work through GitHub
+I deployed a Flask application on Amazon EC2 across two Availability Zones. During setup, Auto Scaling kept replacing instances that passed EC2 status checks but failed the load balancer’s health checks. I traced the problem to a network setting in the launch template.
 
-## Projects
+After fixing it, I deliberately terminated an instance to test recovery. The service stayed available while Auto Scaling launched a replacement.
 
-### Secure Home Remote Access
+[Architecture](https://github.com/JoshfBenros/aws-time-service#architecture) · [Recovery test and troubleshooting](https://github.com/JoshfBenros/aws-time-service#validation-and-troubleshooting)
 
-A home-lab project documenting remote access to my Windows development workstation through a Windows management gateway.
+### [Secure Home Remote Access](https://github.com/JoshfBenros/secure-home-remote-access)
 
-Uses Tailscale for private connectivity, OpenSSH for secure command-line access, RustDesk for remote desktop access, and Wake-on-LAN to start the workstation remotely.
+I wanted to wake and manage my Windows workstation from my Mac without exposing remote access ports to the internet. I set up a dedicated Windows gateway using Tailscale, OpenSSH, RustDesk, and Wake-on-LAN.
 
-[View project](https://github.com/JoshfBenros/secure-home-remote-access)
+I verified that SSH accepted my key and rejected password logins, then rebooted the gateway to confirm I could still connect remotely.
 
-### AWS SAA Home Lab — In Progress
+[Network design](https://github.com/JoshfBenros/secure-home-remote-access/blob/main/docs/architecture.md) · [Troubleshooting notes](https://github.com/JoshfBenros/secure-home-remote-access/blob/main/docs/troubleshooting.md)
 
-An infrastructure learning project supporting my AWS Solutions Architect – Associate studies.
+## What I’m learning
 
-I will use my existing VMware home lab to explore access control, compute, storage, networking, and recovery concepts. Completed exercises will document implementation, troubleshooting, and how the concepts map to AWS, including where local environments differ from AWS managed services.
-
-[View project](https://github.com/JoshfBenros/aws-saa-home-lab)
-
-## Lab Environment
-
-- Windows 11 workstation running VMware Workstation
-- Windows management gateway for remote access
-- Linux virtual machines for infrastructure and security exercises
-- Git and GitHub for version control and documentation
-
-## Connect
-
-- Personal Email: [joshfbenros@hotmail.com](mailto:joshfbenros@hotmail.com)
-- GitHub: [JoshfBenros](https://github.com/JoshfBenros)
+I’m exploring how AWS services work together in event-driven applications. One question I want to test in my next lab is how to have Lambda process a CSV uploaded to S3 without triggering another run when it saves the report.
