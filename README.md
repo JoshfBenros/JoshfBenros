@@ -8,13 +8,13 @@ I hold CompTIA A+ and Security+ certifications and I’m studying for the AWS Ce
 
 ### [AWS Architecture Labs](https://github.com/JoshfBenros/aws-architecture-labs)
 
-I use diagrams and lab plans to explore how AWS services work together. My university IT ticketing design follows a request from submission to notification and shows what happens if one Availability Zone goes offline.
+A growing collection of AWS architecture designs and hands-on labs exploring cloud infrastructure, security, high availability, and event-driven systems.
 
 [Ticketing architecture](https://github.com/JoshfBenros/aws-architecture-labs/tree/main/designs/001-university-ticketing) · [S3 and Lambda lab plan](https://github.com/JoshfBenros/aws-architecture-labs/tree/main/labs/001-s3-lambda-csv)
 
 ### [AWS Time Service](https://github.com/JoshfBenros/aws-time-service)
 
-I deployed a Flask app on EC2 across two Availability Zones. I traced failed load balancer health checks to a launch template setting, fixed it, then terminated an instance to verify that Auto Scaling replaced it.
+A cloud-hosted Flask application deployed across two Availability Zones using EC2, Route 53, Application Load Balancing, and Auto Scaling. Includes infrastructure design, troubleshooting, and recovery testing.
 
 [Request path](https://github.com/JoshfBenros/aws-time-service#request-path) · [Recovery test and troubleshooting](https://github.com/JoshfBenros/aws-time-service/blob/main/docs/validation.md#instance-replacement)
 
