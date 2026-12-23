@@ -6,21 +6,17 @@ I hold CompTIA A+ and Security+ certifications and I’m studying for the AWS Ce
 
 ## Featured projects
 
+### [AWS Architecture Labs](https://github.com/JoshfBenros/aws-architecture-labs)
+
+I use diagrams and lab plans to explore how AWS services work together. My university IT ticketing design follows a request from submission to notification and shows what happens if one Availability Zone goes offline.
+
+[Ticketing architecture](https://github.com/JoshfBenros/aws-architecture-labs/tree/main/designs/001-university-ticketing) · [S3 and Lambda lab plan](https://github.com/JoshfBenros/aws-architecture-labs/tree/main/labs/001-s3-lambda-csv)
+
 ### [AWS Time Service](https://github.com/JoshfBenros/aws-time-service)
 
-I deployed a Flask application on Amazon EC2 across two Availability Zones. During setup, Auto Scaling kept replacing instances that passed EC2 status checks but failed the load balancer’s health checks. I traced the problem to a network setting in the launch template.
+I deployed a Flask app on EC2 across two Availability Zones. I traced failed load balancer health checks to a launch template setting, fixed it, then terminated an instance to verify that Auto Scaling replaced it.
 
-After fixing it, I deliberately terminated an instance to test recovery. The service stayed available while Auto Scaling launched a replacement.
-
-[Architecture](https://github.com/JoshfBenros/aws-time-service#architecture) · [Recovery test and troubleshooting](https://github.com/JoshfBenros/aws-time-service#validation-and-troubleshooting)
-
-### [Secure Home Remote Access](https://github.com/JoshfBenros/secure-home-remote-access)
-
-I wanted to wake and manage my Windows workstation from my Mac without exposing remote access ports to the internet. I set up a dedicated Windows gateway using Tailscale, OpenSSH, RustDesk, and Wake-on-LAN.
-
-I verified that SSH accepted my key and rejected password logins, then rebooted the gateway to confirm I could still connect remotely.
-
-[Network design](https://github.com/JoshfBenros/secure-home-remote-access/blob/main/docs/architecture.md) · [Troubleshooting notes](https://github.com/JoshfBenros/secure-home-remote-access/blob/main/docs/troubleshooting.md)
+[Request path](https://github.com/JoshfBenros/aws-time-service#request-path) · [Recovery test and troubleshooting](https://github.com/JoshfBenros/aws-time-service/blob/main/docs/validation.md#instance-replacement)
 
 ## What I’m learning
 
