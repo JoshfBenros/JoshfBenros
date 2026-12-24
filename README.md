@@ -17,7 +17,3 @@ A growing collection of AWS architecture designs and hands-on labs exploring clo
 A cloud-hosted Flask application deployed across two Availability Zones using EC2, Route 53, Application Load Balancing, and Auto Scaling. Includes infrastructure design, troubleshooting, and recovery testing.
 
 [Request path](https://github.com/JoshfBenros/aws-time-service#request-path) · [Recovery test and troubleshooting](https://github.com/JoshfBenros/aws-time-service/blob/main/docs/validation.md#instance-replacement)
-
-## What I’m learning
-
-I’m exploring how AWS services work together in event-driven applications. One question I want to test in my next lab is how to have Lambda process a CSV uploaded to S3 without triggering another run when it saves the report.
